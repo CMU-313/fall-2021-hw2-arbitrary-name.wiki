@@ -1,6 +1,4 @@
-Welcome to the fall-2021-hw2-arbitrary-name wiki!
-
-## Problem context overview
+## General specifications
 From homework 2's specifications, we know about the following: 
 
 - Assume a single academic program, and that applicants upload single resumes to apply. 
