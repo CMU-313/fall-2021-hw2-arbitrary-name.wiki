@@ -9,7 +9,7 @@ See more detailed descriptions of active branches below.
 * Active:
     - `feature/add-reviewer-change`: Attempts to mirror the document type change functionality to change the reviewer field. Creates `DocumentReviewerChangeView` and registers corresponding events and signals.
 
-Summary of merged changes:
+**Summary of merged changes:**
 * Updated the document model to include a text field 'Reviewer' with a default value of 'None Assigned'.
 * Upon displaying documents at the "All Documents" page, added a `SourceColumn` to the views to render this attribute content.
 * Added a drop down menu to the generic list sub template if and only if the column name is "Reviewer".
