@@ -1,5 +1,4 @@
-This was a mockup our team made for what we envisioned the final result to look like:
-https://drive.google.com/file/d/1mGEOB_DuJ9XRfeIG5PavNn_pHKIa3U1W/view?usp=sharing 
+For reference, this is the [markup](https://github.com/CMU-313/fall-2021-hw2-arbitrary-name/wiki/Frontend-design---mockup) we envisioned our project to look like
 
 Here are the tests for each of the tasks we listed:
 
