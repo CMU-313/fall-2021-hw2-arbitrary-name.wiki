@@ -4,7 +4,8 @@ See more detailed descriptions of active branches below.
     - `master`: this branch contains all of hw1 enhancements on accessibility as well as the changes of the merged branches. This branch is our presentable product branch. 
 * Merged:
     - `feature/add_reviewer_field`: Adding the reviewer field to backend and displaying its text value on the “All documents" page. The pull request that merged this branch can be found at [pull request #12](https://github.com/CMU-313/fall-2021-hw2-arbitrary-name/pull/12)
-    - `feature/dropdown-menu`: frontend code for having a drop down menu displayed on the “All Documents” page. The pull request that merged this branch can be found at [pull request #11](https://github.com/CMU-313/fall-2021-hw2-arbitrary-name/pull/11)
+    - `feature/dropdown-menu`: Frontend code for having a drop down menu displayed on the “All Documents” page. The pull request that merged this branch can be found at [pull request #11](https://github.com/CMU-313/fall-2021-hw2-arbitrary-name/pull/11)
+    - `feature/update_readme`: Updated readme to link info on documentation for how to use and test our feature. The pull request that merged this branch can be found at [pull request #13](https://github.com/CMU-313/fall-2021-hw2-arbitrary-name/pull/13)
 * Active:
     - `feature/add-reviewer-change`: Attempts to mirror the document type change functionality to change the reviewer field. Creates `DocumentReviewerChangeView` and registers corresponding events and signals.
 
