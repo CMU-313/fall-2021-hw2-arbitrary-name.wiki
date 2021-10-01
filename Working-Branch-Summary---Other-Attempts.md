@@ -21,7 +21,7 @@ Note: While the drop down menu does not show up for other columns (retaining fun
 
 **Some other attempts we have made:**
 * We originally tried to simply add a `Reviewer` field to the document model and propagate it up to the index page. However, the index page was not created by simply querying all the relevant entries in the document model. Instead, it uses multiple models and methods to propagate up other information. We attempted to code trace through the `IndexInstanceNodeView` controller, which is responsible for the index page, but it's calls but too numerous for us to extend within the timeframe of the sprint.  
-* We also tried using a simple form and dropdown and placing it into the DocumentListView without worrying about Mayan's preexisting form. We ran into issues having this form actually update the model instance however, as it was not integrated with any of Mayan's functionality to actually change a model's fields.
+* We also tried using a simple form and dropdown and placing it into the `DocumentListView` without worrying about Mayan's preexisting form. We ran into issues having this form actually update the model instance however, as it was not integrated with any of Mayan's functionality to actually change a model's fields.
 * We tried to mimic the behavior of `Tag` to achieve reviewer assignment, but the attempt failed due to the complexity across various models. It was not practical to rewrite everything in `Tags`, nor is it to simply copy and change every `Tag` to `Reviewer`. 
 
 
