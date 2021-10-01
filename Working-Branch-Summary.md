@@ -19,4 +19,7 @@ Note: While the drop down menu does not show up for other columns (retaining fun
 * Motivation: Since Mayan’s pre-existing architecture is complex, we looked towards the functionality related to the ‘document_type’ field to guide our implementation. 
 * More specifically, we noticed that the ‘Change Type’ action mirrored what we were trying to implement with reviewers, and so we tried to copy any code related to changing type, altering it to interact with our reviewer field instead. 
 
+**Some other attempts we have made: **
+* We tried to mimic the behavior of `Tag` to achieve reviewer assignment, but the attempt failed due to the complexity across various models. It was not practical to rewrite everything in `Tags`, nor is it to simply copy and change every `Tag` to `Reviewer`. 
+
 
